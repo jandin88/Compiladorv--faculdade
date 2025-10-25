@@ -1,0 +1,11 @@
+timestamp,type,value,unit,valid
+1683123000,temperature,21.6,C,true
+1683123005,humidity,57.1,%,true
+1683123010,co2,415.2,ppm,true
+1683123015,temperature,29.8,C,true
+1683123020,humidity,63.4,%,false
+1683123025,co2,809.6,ppm,true
+1683123030,temperature,16.9,C,true
+1683123035,humidity,61.0,%,true
+1683123040,light,482.5,lux,true
+1683123045,pressure,99.8,kPa,true
